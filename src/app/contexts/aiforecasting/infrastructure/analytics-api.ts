@@ -22,7 +22,8 @@ import { InsightsResult, PeriodInsights } from '../domain/period-insights.model'
 @Injectable({ providedIn: 'root' })
 export class AnalyticsApi {
   private http = inject(HttpClient);
-  private base = environment.apiUrl;
+  /** Microservicio AI Forecasting: no es la URL del monolito. */
+  private base = environment.aiForecastingApiUrl;
 
   /**
    * Resumen del periodo. `from` y `to` son días (`yyyy-MM-dd`), no instantes;

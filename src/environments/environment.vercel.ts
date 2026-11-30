@@ -13,4 +13,5 @@ export const environment = {
 
   apiUrl: 'https://tayna-durable-unsuperiorly.ngrok-free.dev/api',
   wsUrl: 'wss://tayna-durable-unsuperiorly.ngrok-free.dev/ws',
+  aiForecastingApiUrl: 'https://tayna-durable-unsuperiorly.ngrok-free.dev/api',
 };

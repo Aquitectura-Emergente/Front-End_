@@ -24,7 +24,8 @@ import { Assessment, Criticality } from '../domain/assessment.model';
 @Injectable({ providedIn: 'root' })
 export class ForecastingApi {
   private http = inject(HttpClient);
-  private base = environment.apiUrl;
+  /** Microservicio AI Forecasting: no es la URL del monolito. */
+  private base = environment.aiForecastingApiUrl;
 
   /**
    * Evaluaciones activas de la organización, de la más urgente a la menos:
