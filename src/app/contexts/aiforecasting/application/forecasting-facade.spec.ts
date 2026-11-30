@@ -9,7 +9,7 @@ import { AnalyticsSummary } from '../domain/analytics-summary.model';
 import { Assessment } from '../domain/assessment.model';
 import { WorkerNames } from '../domain/worker-name';
 
-const API = `${environment.apiUrl}/v1/ai-forecasting`;
+const API = `${environment.aiForecastingApiUrl}/v1/ai-forecasting`;
 
 // Espia a mano: los specs de este repo no importan utilidades de vitest.
 class AuthStub {
