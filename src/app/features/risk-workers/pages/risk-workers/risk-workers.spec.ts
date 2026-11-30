@@ -12,7 +12,7 @@ import { ExposureSession } from '../../../../contexts/personaldosimetry/domain/e
 import { ConfirmService } from '../../../../core/services/confirm.service';
 import { environment } from '../../../../../environments/environment';
 
-const API = `${environment.apiUrl}/v1/ai-forecasting`;
+const API = `${environment.aiForecastingApiUrl}/v1/ai-forecasting`;
 const LIST = `${API}/projections/critical-workers`;
 const WORKERS = `${environment.apiUrl}/sso/workers`;
 const PD_SESSIONS = `${environment.apiUrl}/v1/personal-dosimetry/sessions`;

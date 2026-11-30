@@ -45,7 +45,7 @@ class AuthStub {
   get isLoggedIn() { return true; }
 }
 
-const SUMMARY_URL = `${environment.apiUrl}/v1/ai-forecasting/analytics/organizations/8/summary`;
+const SUMMARY_URL = `${environment.aiForecastingApiUrl}/v1/ai-forecasting/analytics/organizations/8/summary`;
 const WORKERS = `${environment.apiUrl}/sso/workers`;
 
 function url(from: string, to: string): string {
@@ -361,7 +361,7 @@ describe('ExposureAnalytics', () => {
   });
 
   describe('analisis con IA', () => {
-    const INSIGHTS_URL = `${environment.apiUrl}/v1/ai-forecasting/analytics/organizations/8/insights`;
+    const INSIGHTS_URL = `${environment.aiForecastingApiUrl}/v1/ai-forecasting/analytics/organizations/8/insights`;
     const insightsUrl = (from: string, to: string, refresh = false) =>
       `${INSIGHTS_URL}?from=${from}&to=${to}&zone=America%2FLima${refresh ? '&refresh=true' : ''}`;
 

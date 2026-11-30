@@ -16,4 +16,7 @@ export const environment = {
     typeof window !== 'undefined'
       ? `${window.location.protocol === 'https:' ? 'wss' : 'ws'}://${window.location.host}/ws`
       : '/ws',
+
+  // Mismo dominio: el proxy tendría que enrutar /api/v1/ai-forecasting al microservicio.
+  aiForecastingApiUrl: '/api',
 };

@@ -22,4 +22,8 @@ export const environment = {
 
   apiUrl: 'https://emsafe-backend.kindground-c19db19d.eastus2.azurecontainerapps.io/api',
   wsUrl: 'wss://emsafe-backend.kindground-c19db19d.eastus2.azurecontainerapps.io/ws',
+
+  // AI Forecasting es un microservicio aparte (otra Container App). ⚠️ Confirmar el FQDN
+  // al crearla: si cambia, hay que editar esto y volver a desplegar el front.
+  aiForecastingApiUrl: 'https://emsafe-ai-forecasting.kindground-c19db19d.eastus2.azurecontainerapps.io/api',
 };
